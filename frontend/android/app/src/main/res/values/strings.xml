@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">mi aplicacion</string>
+    <string name="title_activity_main">mi aplicacion</string>
+    <string name="package_name">com.cristian.miapp</string>
+    <string name="custom_url_scheme">com.cristian.miapp</string>
+</resources>

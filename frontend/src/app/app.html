@@ -1,14 +1,30 @@
 
-<h1>Diagnóstico Angular + Laravel</h1>
+<ion-app>
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Mi aplicación</ion-title>
+    </ion-toolbar>
+  </ion-header>
 
-<h2>Estado: {{ status() }}</h2>
+  <ion-content class="ion-padding">
 
-@if (response()) {
-  <h2>Conexión exitosa</h2>
-  <pre>{{ response() | json }}</pre>
-}
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Diagnóstico del sistema</ion-card-title>
+      </ion-card-header>
 
-@if (error()) {
-  <h2>Error de conexión</h2>
-  <pre>{{ error() | json }}</pre>
-}
+      <ion-card-content>
+        <h2>{{ status() }}</h2>
+
+        @if (response()) {
+          <pre>{{ response() | json }}</pre>
+        }
+
+        @if (error()) {
+          <pre>{{ error() | json }}</pre>
+        }
+      </ion-card-content>
+    </ion-card>
+
+  </ion-content>
+</ion-app>
