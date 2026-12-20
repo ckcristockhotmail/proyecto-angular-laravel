@@ -1,0 +1,14 @@
+
+<h1>Diagnóstico Angular + Laravel</h1>
+
+<h2>Estado: {{ status() }}</h2>
+
+@if (response()) {
+  <h2>Conexión exitosa</h2>
+  <pre>{{ response() | json }}</pre>
+}
+
+@if (error()) {
+  <h2>Error de conexión</h2>
+  <pre>{{ error() | json }}</pre>
+}
