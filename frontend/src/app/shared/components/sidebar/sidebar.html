@@ -1,0 +1,39 @@
+
+<aside class="sidebar">
+
+  <!-- Perfil del usuario -->
+  <div class="user-profile">
+    <div class="user-avatar">
+      <span>CM</span>
+    </div>
+  </div>
+
+  <div class="sidebar-divider"></div>
+
+  <!-- Navegación de módulos -->
+  <nav class="module-navigation">
+
+    @for (module of modules; track module.id) {
+      <button
+        class="module-button"
+        [class.active]="selectedModule === module.id"
+        (click)="selectModule(module.id)"
+        [title]="module.label">
+
+        <span class="module-icon">
+          {{ module.icon }}
+        </span>
+
+      </button>
+    }
+
+  </nav>
+
+  <div class="sidebar-spacer"></div>
+
+  <!-- Configuración -->
+  <button class="settings-button" title="Configuración">
+    ⚙️
+  </button>
+
+</aside>

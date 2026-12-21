@@ -1,30 +1,8 @@
+<div class="app-container">
+  <app-sidebar></app-sidebar>
 
-<ion-app>
-  <ion-header>
-    <ion-toolbar color="primary">
-      <ion-title>Mi aplicación</ion-title>
-    </ion-toolbar>
-  </ion-header>
-
-  <ion-content class="ion-padding">
-
-    <ion-card>
-      <ion-card-header>
-        <ion-card-title>Diagnóstico del sistema</ion-card-title>
-      </ion-card-header>
-
-      <ion-card-content>
-        <h2>{{ status() }}</h2>
-
-        @if (response()) {
-          <pre>{{ response() | json }}</pre>
-        }
-
-        @if (error()) {
-          <pre>{{ error() | json }}</pre>
-        }
-      </ion-card-content>
-    </ion-card>
-
-  </ion-content>
-</ion-app>
+  <main class="main-content">
+    <h1>Mi aplicación</h1>
+    <p>Selecciona un módulo en la barra lateral.</p>
+  </main>
+</div>
