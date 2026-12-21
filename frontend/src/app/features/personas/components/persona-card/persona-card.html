@@ -1,1 +1,33 @@
-<p>persona-card works!</p>
+<article class="persona-card">
+
+  <div class="persona-avatar">
+    @if (persona().foto) {
+      <img [src]="persona().foto" [alt]="persona().nombre">
+    } @else {
+      <span>{{ persona().nombre.charAt(0) }}</span>
+    }
+  </div>
+
+  <h3>{{ persona().nombre }}</h3>
+
+  <div class="persona-status">
+
+    @switch (persona().estadoEconomico) {
+
+      @case ('me_debe') {
+        <span class="status owes-me">Me debe dinero</span>
+      }
+
+      @case ('le_debo') {
+        <span class="status i-owe">Le debo dinero</span>
+      }
+
+      @case ('saldado') {
+        <span class="status settled">Cuentas saldadas</span>
+      }
+
+    }
+
+  </div>
+
+</article>

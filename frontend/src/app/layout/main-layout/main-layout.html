@@ -1,1 +1,31 @@
-<p>main-layout works!</p>
+<div class="app-container">
+
+  <app-sidebar
+    (moduleSelected)="onModuleSelected($event)">
+  </app-sidebar>
+
+  <main class="main-content">
+
+    @switch (selectedModule) {
+
+      @case ('personas') {
+  <app-personas-page />
+}
+
+      @case ('contabilidad') {
+        <h1>Contabilidad</h1>
+      }
+
+      @case ('inventario') {
+        <h1>Inventario</h1>
+      }
+
+      @case ('tareas') {
+        <h1>Tareas</h1>
+      }
+
+    }
+
+  </main>
+
+</div>

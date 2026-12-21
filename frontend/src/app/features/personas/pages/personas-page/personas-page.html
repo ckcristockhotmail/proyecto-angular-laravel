@@ -1,1 +1,22 @@
-<p>personas-page works!</p>
+<section class="personas-page">
+
+  <header class="page-header">
+    <div>
+      <h1>Personas</h1>
+      <p>Administra tus contactos y relaciones económicas.</p>
+    </div>
+
+    <button class="add-button">
+      + Agregar persona
+    </button>
+  </header>
+
+  <div class="personas-grid">
+
+    @for (persona of personas; track persona.id) {
+      <app-persona-card [persona]="persona" />
+    }
+
+  </div>
+
+</section>

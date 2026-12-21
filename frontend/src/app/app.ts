@@ -1,10 +1,11 @@
+
 import { Component } from '@angular/core';
-import { Sidebar } from './shared/components/sidebar/sidebar';
+import { MainLayout } from './layout/main-layout/main-layout';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [Sidebar],
+  imports: [MainLayout],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

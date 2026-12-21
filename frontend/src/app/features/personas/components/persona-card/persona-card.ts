@@ -1,9 +1,13 @@
-import { Component } from '@angular/core';
+
+import { Component, input } from '@angular/core';
+import { Persona } from '../../models/persona.model';
 
 @Component({
-  imports: [],
   selector: 'app-persona-card',
-  styleUrl: './persona-card.css',
+  standalone: true,
   templateUrl: './persona-card.html',
+  styleUrl: './persona-card.css'
 })
-export class PersonaCard {}
+export class PersonaCard {
+  persona = input.required<Persona>();
+}
